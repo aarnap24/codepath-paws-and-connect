@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="styles.css">
+        <!-- head
+
+        Purpose:
+        - Title used here shows up in the browser tab
+        - Link to the favicon (small image that appears in the browser tab)
+        - Link to the CSS file (used to style the webpage)
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) (favicon)
+        - [ ] Any time after
+        -->
+        <title>Paws & Connect</title>
+    </head>
+
+    
+    
+    <body>
+        <!-- navbar
+
+        Purpose:
+        - Navigation bar that allows users to jump to different sections of the webpage
+        - Also holds buttons for user settings (dark mode, reduce motion)
+
+        When To Modify:
+        - [ ] Project 4 (REQUIRED FEATURE)
+        - [ ] Project 5 (REQUIRED FEATURE) 
+        - [ ] Project 8 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        -->
+
+        <div class="navbar">
+            <ul>
+                <li><a href="#heading">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#rsvp">RSVP</a></li>
+                <li><button id="theme-button">Toggle Dark Mode</button></li>
+            </ul>
+        </div>
+
+        <!-- headings
+
+        Purpose:
+        - Main header section of the webpage
+        - Contains the title, subtitle, image, and key buttons for the webpage
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 3 (REQUIRED FEATURE) 
+        - [ ] Project 4 (REQUIRED FEATURE) 
+        - [ ] Any time after
+        -->
+
+        <div class="header-container">
+            <div class="header-item">
+                <img id="header-img" src="./img/pawheart.png" alt="Paws & Connect Logo" width="250">
+            </div>
+            <div class="header-item" id="heading">
+                <h1>Paws & Connect!</h1>
+                <h2>Where love finds its perfect paw-tner!</h2>
+            </div>
+        </div>
+        
+        
+        <!-- about
+
+        Purpose:
+        - Section for general info about the event
+        - Contains a video, description, and key points about the event
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+            <h2 id="about">About the Event</h2>
+            <p>Dozens of adorable, adoptable pets are waiting to meet YOU! 
+                Join us for a fun-filled day where you can cuddle puppies,<br> 
+                play with kittens, and maybe even take home your new best 
+                friend – all while supporting local animal rescues!</p>
+
+            <h3>Paws, Love, and Happily Ever After Starts Here!</h3>
+            <ul>
+                <li> <b>🎾 Playtime Galore:</b> <i> Meet and cuddle adorable, 
+                    adoptable pets ready for their forever homes.</i></li>
+                <li> <b>🤝 Expert Guidance:</b> <i> Get adoption advice from 
+                    local rescue specialists.</i></li>
+                <li> <b>🎉 Fun for All:</b> <i>Enjoy games, photo ops, and 
+                    pet-themed activities!</i></li>
+            </ul>
+
+        <!-- schedule
+
+        Purpose:
+        - Section for specific info about the event's schedule
+        - Contains images and descriptions of each activity
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+        <h2 id="schedule">Event Schedule</h2>
+        <div class="schedule-grid">
+            <div class="time-card">
+                <img alt="" src="./img/floofypup.jpg" width="250"/>
+                <h3>11:00 am – Check-in opens</h3>
+                <p>Check-in opens at 11:00 am! Please arrive between then
+                and 12:00 pm so we may begin the event as soon as possible.</p>
+            </div>
+            
+            <div class="time-card">
+                <img alt="Image description" src="./img/flowerkitty.jpg" width="250"/>
+                <h3>12:15 pm – Fun begins!</h3>
+                <p>Time to meet your new furry friends! Your assigned group 
+                    will head to a playroom filled with adorable animals. Take 
+                    this time to get to know each friend before moving 
+                    on to the next. Who knows? You might just meet your symbiotic
+                    soulmate!</p>
+            </div>
+
+            <div class="time-card">
+                <img alt="Image description" src="./img/bunnybasket.jpg" width="250"/>
+                <h3>1:30 pm - Guidance Corner Opens!</h3>
+                <p>Want to adopt but don't know where to start? The Guidance
+                    Corner is just for you! Consult local rescue specialists
+                    and get your questions answered!</p>
+            </div>
+        </div>
+
+        <!-- rsvp
+        Purpose:
+        - Section for users to sign up for the event
+        - Contains a form for users to input their information, 
+        and a list of other users who have signed up
+
+        When To Modify:
+        - [ ] Project 6 (REQUIRED FEATURE) 
+        - [ ] Project 6 (STRETCH FEATURE) 
+        - [ ] Any time after
+        --> 
+        <div id="rsvp">
+            <h2 id="rsvp-head">RSVP</h2>
+            <div class="rsvp-container">
+                <div class="rsvp-para">
+                    <p>Don't miss out on the ultimate tail-wagging, purr-fect day! By RSVP'ing now, 
+                    you'll secure your spot at our pet adoption extravaganza. Every "I'm coming!" 
+                    helps us prepare more play zones, treats, and cozy meetup spaces for you and your 
+                    potential furry soulmate. Paws what you're doing - let us know you're coming 
+                    so we can give you (and our adoptable pets) the best experience possible. 
+                    RSVP today and let the countdown to joy begin!</p>
+                </div>
+                <div class="rsvp-participants">
+                    <p>🐾 Amruta from Michigan is joining the paw-ty!</p>
+                    <p>🐾 Raheela from Illinois is joining the paw-ty!</p>
+                    <p>🐾 Shrinidhi from Wisconsin is joining the paw-ty!</p>
+                    <p id="rsvp-count">😻 3 people have pounced on this invite!</p>
+                </div>
+            </div>
+
+            <!--- Sign RSVP Form --->
+            <div class="form-container">
+                <form id="rsvp-form" title="rsvp-form">
+                    <label>Name:</label>
+                    <input id="name">
+                    <label>Home State:</label>
+                    <input id="state">
+                    <label>Email:</label>
+                    <input id="email">
+                    <button id="rsvp-button">Submit RSVP</button>
+                </form> 
+            </div>      
+        </div>
+
+        <!-- success modal
+
+        Purpose:
+        - Modal that appears when a user successfully signs up for the event
+        - Contains a personalized message and image
+
+        When To Modify:
+        - [ ] Project 9 (REQUIRED FEATURE)
+        - [ ] Project 9 (STRETCH FEATURE) 
+        - [ ] Any time after
+        --> 
+
+        <div id="success-modal" class="modal" title = "modal">
+            <div class="modal-container">
+                <div id="modal-item">
+                    <p id="modal-text">Pawsitively confirmed!<br><br> Thanks for RSVP’ing! You’re now part of the pack – see you there! No ruff excuses!</p>
+                </div>
+                <div id="modal-item">
+                    <button id="close-button">X</button>
+                    <img id="modal-img" alt="Image description" src="./img/cutebunny1.png" width="250"/>
+                </div>
+            </div>
+        </div> 
+
+        <!-- links
+
+        Purpose:
+        - Links to other resources related to the event
+
+        When To Modify:
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+        <div class="footer">
+            <ul>
+                <li><a class="block" href="https://www.codepath.org">Home</a></li>
+                <li><a class="block" href="https://www.hhhstopeka.org/adopt/top-10-reasons-to-adopt-from-an-animal-shelter/">Learn more</a></li>
+
+            </ul>
+        </div>
+        
+        <div class="links-section">
+            <h2 id="links">Links</h3>
+            <a class="block" href="https://www.codepath.org">Home</a>
+        </div>
+        
+        <script src="index.js"></script>
+    </body>
+
+</html>
